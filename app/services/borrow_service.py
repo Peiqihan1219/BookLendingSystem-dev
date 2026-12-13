@@ -74,7 +74,10 @@ def check_borrowable(user, book) -> tuple[bool, str]:
     limit = borrow_limit_of(user)
     current = active_borrow_count(user.id)
     if current >= limit:
-        return False, f"你的可借上限是 {limit} 册，当前在借 {current} 册，请先归还部分图书"
+        return False, (
+            f"你的可借上限是 {limit} 册，当前在借 {current} 册，"
+            "请先归还部分图书后再提交申请"
+        )
 
     if overdue_records(user.id):
         return False, "你有逾期未还的图书，请先归还后再借阅"
