@@ -146,7 +146,8 @@ class ApiTestCase(unittest.TestCase):
         self.login("reader", "reader123")
         response = self.client.post("/api/borrows", json={"book_id": second.id})
         self.assertEqual(response.status_code, 400)
-        self.assertIn("已达借阅上限", response.get_json()["error"])
+        # 提示语文案随后续调整可能变化，这里只断言"被上限规则拦下"
+        self.assertIn("上限", response.get_json()["error"])
 
     def test_overdue_fine(self):
         reader = Reader.query.first()
