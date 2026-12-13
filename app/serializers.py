@@ -67,6 +67,8 @@ def record_to_dict(record: BorrowRecord) -> dict:
             "title": book.title,
             "author": book.author,
             "isbn": book.isbn,
+            "available_copies": book.available_copies,
+            "total_copies": book.total_copies,
         } if book else None,
         "user": {
             "id": user.id,
