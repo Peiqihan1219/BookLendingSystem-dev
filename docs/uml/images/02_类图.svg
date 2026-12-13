@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="1000" viewBox="0 0 1300 1000">
+<title>图书借阅管理系统 类图</title>
+<rect width="1300" height="1000" fill="#ffffff"/>
+<text x="650" y="36" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="20" text-anchor="middle" font-weight="700" font-style="normal" fill="#1f2933">图书借阅管理系统 · 类图（裴杞涵 2024214392）</text>
+<rect x="380" y="70" width="300" height="258" rx="3" fill="#ffffff" stroke="#44526b" stroke-width="1.4"/>
+<rect x="380" y="70" width="300" height="34" rx="3" fill="#e8edfb" stroke="#44526b" stroke-width="1.4"/>
+<rect x="380" y="98" width="300" height="6" rx="0" fill="#e8edfb" stroke="none" stroke-width="1.4"/>
+<line x1="380" y1="104" x2="680" y2="104" stroke="#44526b" stroke-width="1.2"/>
+<text x="530.0" y="93" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="15" text-anchor="middle" font-weight="700" font-style="italic" fill="#1f2933">User</text>
+<text x="530.0" y="62" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="italic" fill="#6b7785">«abstract»</text>
+<text x="392" y="118" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+int id</text>
+<text x="392" y="138" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+String username</text>
+<text x="392" y="158" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+String password_hash</text>
+<text x="392" y="178" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+String real_name</text>
+<text x="392" y="198" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+String email</text>
+<text x="392" y="218" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+String role</text>
+<text x="392" y="238" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+DateTime created_at</text>
+<line x1="380" y1="256" x2="680" y2="256" stroke="#44526b" stroke-width="1"/>
+<text x="392" y="270" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+set_password(raw_password)</text>
+<text x="392" y="290" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+check_password(raw_password): bool</text>
+<text x="392" y="310" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+is_librarian: bool</text>
+<rect x="200" y="420" width="300" height="84" rx="3" fill="#ffffff" stroke="#44526b" stroke-width="1.4"/>
+<rect x="200" y="420" width="300" height="34" rx="3" fill="#e8edfb" stroke="#44526b" stroke-width="1.4"/>
+<rect x="200" y="448" width="300" height="6" rx="0" fill="#e8edfb" stroke="none" stroke-width="1.4"/>
+<line x1="200" y1="454" x2="500" y2="454" stroke="#44526b" stroke-width="1.2"/>
+<text x="350.0" y="443" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="15" text-anchor="middle" font-weight="700" font-style="normal" fill="#1f2933">Reader</text>
+<text x="212" y="468" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+String student_no</text>
+<text x="212" y="488" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+String class_name</text>
+<rect x="580" y="420" width="300" height="64" rx="3" fill="#ffffff" stroke="#44526b" stroke-width="1.4"/>
+<rect x="580" y="420" width="300" height="34" rx="3" fill="#e8edfb" stroke="#44526b" stroke-width="1.4"/>
+<rect x="580" y="448" width="300" height="6" rx="0" fill="#e8edfb" stroke="none" stroke-width="1.4"/>
+<line x1="580" y1="454" x2="880" y2="454" stroke="#44526b" stroke-width="1.2"/>
+<text x="730.0" y="443" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="15" text-anchor="middle" font-weight="700" font-style="normal" fill="#1f2933">Librarian</text>
+<text x="592" y="468" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+String employee_no</text>
+<rect x="380" y="640" width="300" height="258" rx="3" fill="#ffffff" stroke="#44526b" stroke-width="1.4"/>
+<rect x="380" y="640" width="300" height="34" rx="3" fill="#e8edfb" stroke="#44526b" stroke-width="1.4"/>
+<rect x="380" y="668" width="300" height="6" rx="0" fill="#e8edfb" stroke="none" stroke-width="1.4"/>
+<line x1="380" y1="674" x2="680" y2="674" stroke="#44526b" stroke-width="1.2"/>
+<text x="530.0" y="663" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="15" text-anchor="middle" font-weight="700" font-style="normal" fill="#1f2933">BorrowRecord</text>
+<text x="392" y="688" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+int id</text>
+<text x="392" y="708" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+String status</text>
+<text x="392" y="728" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+DateTime apply_date</text>
+<text x="392" y="748" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+Date borrow_date</text>
+<text x="392" y="768" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+Date due_date</text>
+<text x="392" y="788" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+Date return_date</text>
+<text x="392" y="808" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+int renew_count</text>
+<text x="392" y="828" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+float fine</text>
+<line x1="380" y1="846" x2="680" y2="846" stroke="#44526b" stroke-width="1"/>
+<text x="392" y="860" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+days_overdue(): int</text>
+<text x="392" y="880" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+calc_fine(per_day): float</text>
+<rect x="940" y="80" width="300" height="104" rx="3" fill="#ffffff" stroke="#44526b" stroke-width="1.4"/>
+<rect x="940" y="80" width="300" height="34" rx="3" fill="#e8edfb" stroke="#44526b" stroke-width="1.4"/>
+<rect x="940" y="108" width="300" height="6" rx="0" fill="#e8edfb" stroke="none" stroke-width="1.4"/>
+<line x1="940" y1="114" x2="1240" y2="114" stroke="#44526b" stroke-width="1.2"/>
+<text x="1090.0" y="103" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="15" text-anchor="middle" font-weight="700" font-style="normal" fill="#1f2933">Category</text>
+<text x="952" y="128" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+int id</text>
+<text x="952" y="148" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+String name</text>
+<text x="952" y="168" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+String description</text>
+<rect x="940" y="270" width="300" height="278" rx="3" fill="#ffffff" stroke="#44526b" stroke-width="1.4"/>
+<rect x="940" y="270" width="300" height="34" rx="3" fill="#e8edfb" stroke="#44526b" stroke-width="1.4"/>
+<rect x="940" y="298" width="300" height="6" rx="0" fill="#e8edfb" stroke="none" stroke-width="1.4"/>
+<line x1="940" y1="304" x2="1240" y2="304" stroke="#44526b" stroke-width="1.2"/>
+<text x="1090.0" y="293" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="15" text-anchor="middle" font-weight="700" font-style="normal" fill="#1f2933">Book</text>
+<text x="952" y="318" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+int id</text>
+<text x="952" y="338" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+String isbn</text>
+<text x="952" y="358" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+String title</text>
+<text x="952" y="378" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+String author</text>
+<text x="952" y="398" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+String publisher</text>
+<text x="952" y="418" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+int total_copies</text>
+<text x="952" y="438" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+int available_copies</text>
+<text x="952" y="458" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+String location</text>
+<text x="952" y="478" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+String summary</text>
+<line x1="940" y1="496" x2="1240" y2="496" stroke="#44526b" stroke-width="1"/>
+<text x="952" y="510" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+is_available: bool</text>
+<text x="952" y="530" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#1f2933">+borrowed_copies: int</text>
+<line x1="350" y1="420" x2="470" y2="330" stroke="#44526b" stroke-width="1.5"/>
+<polygon points="470,330 457.2,324.3 466.6,316.4" fill="#ffffff" stroke="#44526b" stroke-width="1.5"/>
+<text x="370" y="392" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#6b7785">继承</text>
+<line x1="730" y1="420" x2="620" y2="330" stroke="#44526b" stroke-width="1.5"/>
+<polygon points="620,330 623.4,316.4 632.8,324.3" fill="#ffffff" stroke="#44526b" stroke-width="1.5"/>
+<text x="706" y="392" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#6b7785">继承</text>
+<line x1="530" y1="330" x2="530" y2="640" stroke="#44526b" stroke-width="1.5"/>
+<text x="542" y="350" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#6b7785">1</text>
+<text x="542" y="628" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#6b7785">0..*</text>
+<text x="536" y="492" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#3b5bdb">借阅</text>
+<line x1="1090" y1="200" x2="1090" y2="270" stroke="#44526b" stroke-width="1.5"/>
+<text x="1098" y="220" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#6b7785">1</text>
+<text x="1098" y="262" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#6b7785">0..*</text>
+<text x="1082" y="232" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="end" font-weight="normal" font-style="normal" fill="#3b5bdb">包含</text>
+<line x1="940" y1="500" x2="700" y2="720" stroke="#44526b" stroke-width="1.5"/>
+<text x="924" y="512" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="12" text-anchor="end" font-weight="normal" font-style="normal" fill="#6b7785">1</text>
+<text x="710" y="736" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#6b7785">0..*</text>
+<text x="846" y="596" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3b5bdb">被借</text>
+<text x="40" y="950" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#6b7785">说明：User 为抽象基类，Reader/Librarian 单表继承；BorrowRecord 是 Reader 与 Book 多对多的关联实体。</text>
+</svg>

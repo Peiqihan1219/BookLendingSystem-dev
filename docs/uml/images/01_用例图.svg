@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="960" viewBox="0 0 1400 960">
+<title>图书借阅管理系统 用例图</title>
+<rect width="1400" height="960" fill="#ffffff"/>
+<text x="700" y="36" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="20" text-anchor="middle" font-weight="700" font-style="normal" fill="#1f2933">图书借阅管理系统 · 用例图（裴杞涵 2024214392）</text>
+<rect x="320" y="66" width="800" height="700" rx="6" fill="#fcfdff" stroke="#6b7785" stroke-width="1.6"/>
+<text x="340" y="96" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="17" text-anchor="start" font-weight="700" font-style="normal" fill="#3b5bdb">图书借阅管理系统</text>
+<ellipse cx="470" cy="152" rx="112" ry="32" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="470" y="158" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1f2933">登录 / 注册</text>
+<ellipse cx="470" cy="262" rx="112" ry="32" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="470" y="268" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1f2933">检索图书</text>
+<ellipse cx="470" cy="372" rx="112" ry="32" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="470" y="378" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1f2933">提交借阅申请</text>
+<ellipse cx="470" cy="482" rx="112" ry="32" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="470" y="488" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1f2933">续借</text>
+<ellipse cx="470" cy="592" rx="112" ry="32" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="470" y="598" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1f2933">缴纳逾期罚款</text>
+<ellipse cx="990" cy="152" rx="112" ry="32" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="990" y="158" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1f2933">审批借阅申请</text>
+<ellipse cx="990" cy="262" rx="112" ry="32" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="990" y="268" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1f2933">办理还书</text>
+<ellipse cx="990" cy="372" rx="112" ry="32" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="990" y="378" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1f2933">维护图书信息</text>
+<ellipse cx="990" cy="482" rx="112" ry="32" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="990" y="488" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1f2933">查看借阅统计</text>
+<ellipse cx="990" cy="592" rx="112" ry="32" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="990" y="598" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1f2933">查看逾期清单</text>
+<ellipse cx="730" cy="372" rx="112" ry="32" fill="#f6f0ff" stroke="#7c4ddb" stroke-width="1.5"/>
+<text x="730" y="378" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1f2933">校验借阅资格</text>
+<ellipse cx="730" cy="592" rx="112" ry="32" fill="#f6f0ff" stroke="#7c4ddb" stroke-width="1.5"/>
+<text x="730" y="598" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1f2933">计算逾期罚款</text>
+<circle cx="200" cy="330" r="12" fill="#ffffff" stroke="#44526b" stroke-width="1.8"/>
+<line x1="200" y1="342" x2="200" y2="376" stroke="#44526b" stroke-width="1.8"/>
+<line x1="180" y1="354" x2="220" y2="354" stroke="#44526b" stroke-width="1.8"/>
+<line x1="200" y1="376" x2="185" y2="402" stroke="#44526b" stroke-width="1.8"/>
+<line x1="200" y1="376" x2="215" y2="402" stroke="#44526b" stroke-width="1.8"/>
+<text x="200" y="426" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="16" text-anchor="middle" font-weight="600" font-style="normal" fill="#1f2933">读者</text>
+<circle cx="1250" cy="300" r="12" fill="#ffffff" stroke="#44526b" stroke-width="1.8"/>
+<line x1="1250" y1="312" x2="1250" y2="346" stroke="#44526b" stroke-width="1.8"/>
+<line x1="1230" y1="324" x2="1270" y2="324" stroke="#44526b" stroke-width="1.8"/>
+<line x1="1250" y1="346" x2="1235" y2="372" stroke="#44526b" stroke-width="1.8"/>
+<line x1="1250" y1="346" x2="1265" y2="372" stroke="#44526b" stroke-width="1.8"/>
+<text x="1250" y="396" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="16" text-anchor="middle" font-weight="600" font-style="normal" fill="#1f2933">图书管理员</text>
+<circle cx="1150" cy="790" r="12" fill="#ffffff" stroke="#44526b" stroke-width="1.8"/>
+<line x1="1150" y1="802" x2="1150" y2="836" stroke="#44526b" stroke-width="1.8"/>
+<line x1="1130" y1="814" x2="1170" y2="814" stroke="#44526b" stroke-width="1.8"/>
+<line x1="1150" y1="836" x2="1135" y2="862" stroke="#44526b" stroke-width="1.8"/>
+<line x1="1150" y1="836" x2="1165" y2="862" stroke="#44526b" stroke-width="1.8"/>
+<text x="1150" y="886" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="16" text-anchor="middle" font-weight="600" font-style="normal" fill="#1f2933">系统定时任务</text>
+<line x1="200" y1="400" x2="436.7335388561635" y2="182.55586060619055" stroke="#44526b" stroke-width="1.4"/>
+<line x1="200" y1="400" x2="415.3503991071117" y2="289.9320182341429" stroke="#44526b" stroke-width="1.4"/>
+<line x1="200" y1="400" x2="364.7203858801281" y2="382.91788590872744" stroke="#44526b" stroke-width="1.4"/>
+<line x1="200" y1="400" x2="393.25688753940733" y2="458.69283251196816" stroke="#44526b" stroke-width="1.4"/>
+<line x1="200" y1="400" x2="428.24430998736096" y2="562.3070648799012" stroke="#44526b" stroke-width="1.4"/>
+<line x1="1245" y1="360" x2="1027.0251166684677" y2="182.20087947859332" stroke="#44526b" stroke-width="1.4"/>
+<line x1="1245" y1="360" x2="1056.8220559697093" y2="287.68063327463335" stroke="#44526b" stroke-width="1.4"/>
+<line x1="1245" y1="360" x2="1100.5110569447581" y2="366.7994796731879" stroke="#44526b" stroke-width="1.4"/>
+<line x1="1245" y1="360" x2="1047.424699892411" y2="454.52622201225836" stroke="#44526b" stroke-width="1.4"/>
+<line x1="1245" y1="360" x2="1023.556625034972" y2="561.4700509485745" stroke="#44526b" stroke-width="1.4"/>
+<line x1="1150" y1="780" x2="1016.4629360208214" y2="623.0939498244652" stroke="#44526b" stroke-width="1.4"/>
+<line x1="582.0" y1="372.0" x2="618.0" y2="372.0" stroke="#7c4ddb" stroke-width="1.4" stroke-dasharray="7,5"/>
+<polyline points="606.1,377.3 618.0,372.0 606.1,366.7" fill="none" stroke="#7c4ddb" stroke-width="1.4"/>
+<text x="600" y="320" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="italic" fill="#7c4ddb">«include»</text>
+<line x1="532.6816609336283" y1="455.48083575884954" x2="667.3183390663717" y2="398.51916424115046" stroke="#7c4ddb" stroke-width="1.4" stroke-dasharray="7,5"/>
+<polyline points="658.4,408.0 667.3183390663717,398.51916424115046 654.3,398.3" fill="none" stroke="#7c4ddb" stroke-width="1.4"/>
+<text x="594.0" y="445.0" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="italic" fill="#7c4ddb">«include»</text>
+<line x1="954.1693274817333" y1="182.31826136161035" x2="765.8306725182667" y2="341.6817386383896" stroke="#7c4ddb" stroke-width="1.4" stroke-dasharray="7,5"/>
+<polyline points="771.5,330.0 765.8306725182667,341.6817386383896 778.3,338.0" fill="none" stroke="#7c4ddb" stroke-width="1.4"/>
+<text x="870.0" y="248.0" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="italic" fill="#7c4ddb">«include»</text>
+<line x1="965.4033787872705" y1="293.2187884623105" x2="754.5966212127295" y2="560.7812115376895" stroke="#7c4ddb" stroke-width="1.4" stroke-dasharray="7,5"/>
+<polyline points="757.8,548.2 754.5966212127295,560.7812115376895 766.1,554.7" fill="none" stroke="#7c4ddb" stroke-width="1.4"/>
+<text x="876.0" y="417.0" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="italic" fill="#7c4ddb">«include»</text>
+<line x1="878.0" y1="592.0" x2="842.0" y2="592.0" stroke="#7c4ddb" stroke-width="1.4" stroke-dasharray="7,5"/>
+<polyline points="853.9,586.7 842.0,592.0 853.9,597.3" fill="none" stroke="#7c4ddb" stroke-width="1.4"/>
+<text x="852" y="546" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="italic" fill="#7c4ddb">«include»</text>
+<line x1="582.0" y1="592.0" x2="618.0" y2="592.0" stroke="#7c4ddb" stroke-width="1.4" stroke-dasharray="7,5"/>
+<polyline points="606.1,597.3 618.0,592.0 606.1,586.7" fill="none" stroke="#7c4ddb" stroke-width="1.4"/>
+<text x="600" y="640" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="italic" fill="#7c4ddb">«extend»</text>
+<text x="340" y="820" font-family="'Microsoft YaHei','Segoe UI',SimHei,sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#6b7785">说明：虚线箭头 «include» 表示被包含的公共用例，«extend» 表示可选扩展行为。</text>
+</svg>
