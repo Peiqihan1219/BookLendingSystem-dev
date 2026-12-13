@@ -47,10 +47,13 @@ def overdue_records(user_id: int | None = None) -> list[BorrowRecord]:
 def borrow_limit_of(user) -> int:
     """读者的可借上限。
 
-    后续如果需要按读者类型区分（例如教师/研究生可借更多册），
-    只需在这里扩展判断，调用方无需改动。
+    默认取配置里的 BORROW_LIMIT；研究生（班级名含「研」）可多借 3 册，
+    后续要按教师/管理员身份细分，只需在这里继续扩展。
     """
-    return _rule("BORROW_LIMIT")
+    limit = _rule("BORROW_LIMIT")
+    if "研" in (getattr(user, "class_name", "") or ""):
+        limit += 3
+    return limit
 
 
 def check_borrowable(user, book) -> tuple[bool, str]:
@@ -71,7 +74,7 @@ def check_borrowable(user, book) -> tuple[bool, str]:
     limit = borrow_limit_of(user)
     current = active_borrow_count(user.id)
     if current >= limit:
-        return False, f"已达借阅上限（已借 {current} / 上限 {limit} 册），请归还部分图书后再借"
+        return False, f"你的可借上限是 {limit} 册，当前在借 {current} 册，请先归还部分图书"
 
     if overdue_records(user.id):
         return False, "你有逾期未还的图书，请先归还后再借阅"
