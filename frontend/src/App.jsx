@@ -1,5 +1,5 @@
 /**
- * 路由表：公共页面 + 登录后页面（馆员页面在后续功能分支中补充）。
+ * 路由表：公共页面 + 登录后页面 + 馆员页面（用 RequireAuth 守卫）。
  * 作者：裴杞涵 2024214392
  */
 import { Route, Routes } from "react-router-dom";
@@ -12,6 +12,10 @@ import Login from "./pages/Login.jsx";
 import Register from "./pages/Register.jsx";
 import MyBorrows from "./pages/MyBorrows.jsx";
 import Profile from "./pages/Profile.jsx";
+import ManageBorrows from "./pages/ManageBorrows.jsx";
+import ManageBooks from "./pages/ManageBooks.jsx";
+import BookForm from "./pages/BookForm.jsx";
+import Dashboard from "./pages/Dashboard.jsx";
 import NotFound from "./pages/NotFound.jsx";
 
 export default function App() {
@@ -37,6 +41,47 @@ export default function App() {
           element={
             <RequireAuth>
               <Profile />
+            </RequireAuth>
+          }
+        />
+
+        <Route
+          path="/manage/borrows"
+          element={
+            <RequireAuth librarian>
+              <ManageBorrows />
+            </RequireAuth>
+          }
+        />
+        <Route
+          path="/manage/books"
+          element={
+            <RequireAuth librarian>
+              <ManageBooks />
+            </RequireAuth>
+          }
+        />
+        <Route
+          path="/manage/books/new"
+          element={
+            <RequireAuth librarian>
+              <BookForm />
+            </RequireAuth>
+          }
+        />
+        <Route
+          path="/manage/books/:id/edit"
+          element={
+            <RequireAuth librarian>
+              <BookForm />
+            </RequireAuth>
+          }
+        />
+        <Route
+          path="/manage/dashboard"
+          element={
+            <RequireAuth librarian>
+              <Dashboard />
             </RequireAuth>
           }
         />
